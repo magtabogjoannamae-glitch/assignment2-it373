@@ -1,0 +1,7 @@
+Environment Checklist
+
+1. Python version: 3.12.6
+2. Virtual environment: Activated (venv)
+3. Django version: 5.0.6
+4. Runserver: Working (http://127.0.0.1:8000/)
+5. Git remote: Connected to https://github.com/magtabogjoannamae-glitch/assignment2-it373.git
